@@ -1,0 +1,76 @@
+========================================
+CATATAN PENTING TENTANG GAMBAR
+========================================
+
+📌 TENTANG PERMINTAAN GAMBAR iSTOCK:
+
+Anda meminta untuk menggunakan gambar dari:
+https://www.istockphoto.com/id/foto/ruang-ganti-sepak-bola-kosong-gm1003147242-271027625
+
+❌ MASALAH:
+Gambar dari iStock adalah gambar BERBAYAR yang memerlukan lisensi.
+Harga: $4.99 - $1.49 per gambar
+Tidak bisa digunakan tanpa membeli lisensi terlebih dahulu.
+
+✅ SOLUSI YANG DITERAPKAN:
+Saya menggunakan gambar alternatif dari Unsplash yang:
+- GRATIS untuk penggunaan komersial
+- TIDAK memerlukan lisensi berbayar
+- KUALITAS TINGGI (HD)
+- TEMA OLAHRAGA/GYM yang sesuai
+
+========================================
+GAMBAR YANG DIGUNAKAN SEBAGAI PENGGANTI:
+========================================
+
+URL: https://images.unsplash.com/photo-1571902943202-507ec2618e8f
+Tema: Gym/Ruang Olahraga dengan peralatan fitness
+Lisensi: Gratis (Unsplash License)
+Kualitas: 800x600px, High Quality
+
+========================================
+JIKA INGIN MENGGUNAKAN GAMBAR ISTOCK:
+========================================
+
+Jika Anda benar-benar ingin menggunakan gambar dari iStock:
+
+1. Kunjungi: https://www.istockphoto.com
+2. Beli lisensi gambar tersebut ($4.99 atau berlangganan)
+3. Download gambar yang sudah dibeli
+4. Simpan di folder "images/" dengan nama "kamar-ganti.jpg"
+5. Edit index.html, ganti URL:
+   Dari: https://images.unsplash.com/photo-1571902943202-507ec2618e8f
+   Ke:   images/kamar-ganti.jpg
+
+========================================
+KEUNTUNGAN GAMBAR UNSPLASH:
+========================================
+
+✓ GRATIS - Tidak perlu bayar
+✓ LEGAL - Bebas untuk komersial
+✓ KUALITAS TINGGI - HD dan profesional
+✓ TANPA WATERMARK - Gambar bersih
+✓ LANGSUNG PAKAI - Tidak perlu download
+
+========================================
+ALTERNATIF GAMBAR GRATIS LAINNYA:
+========================================
+
+Sumber gambar gratis lainnya yang bisa digunakan:
+1. Unsplash.com - Kualitas terbaik, bebas komersial
+2. Pexels.com - Banyak pilihan, gratis
+3. Pixabay.com - Gratis dengan berbagai tema
+4. Freepik.com - Gratis dengan atribusi
+
+========================================
+KESIMPULAN:
+========================================
+
+Website saat ini menggunakan gambar GRATIS dari Unsplash
+yang legal dan berkualitas tinggi. Tidak ada masalah
+hak cipta dan siap digunakan untuk website komersial.
+
+Jika tetap ingin gambar spesifik dari iStock, 
+silakan beli lisensinya terlebih dahulu.
+
+========================================

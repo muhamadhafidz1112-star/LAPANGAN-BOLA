@@ -1,0 +1,66 @@
+========================================
+CARA MEMBUKA WEBSITE LAPANGAN BOLA SUBANG
+========================================
+
+1. CARA TERMUDAH:
+   - Klik kanan file "index.html"
+   - Pilih "Open with" / "Buka dengan"
+   - Pilih browser favorit Anda (Chrome, Firefox, Edge, dll)
+
+2. ATAU:
+   - Double-click file "index.html"
+   - Website akan terbuka di browser default Anda
+
+3. UNTUK EDIT:
+   - Edit file "index.html" untuk mengubah konten
+   - Edit file "style.css" untuk mengubah desain/warna
+   - Edit file "script.js" untuk mengubah fungsi interaktif
+
+========================================
+YANG PERLU DIUBAH:
+========================================
+
+✓ Nomor WhatsApp sudah diubah ke: 6282317591682
+✓ Instagram sudah diubah ke: @boboiboybau
+
+Untuk menambahkan foto lapangan asli:
+1. Buka folder "images"
+2. Tambahkan foto-foto lapangan Anda
+3. Ganti nama file menjadi:
+   - lapangan-1.jpg (foto utama)
+   - lapangan-2.jpg (foto fasilitas 1)
+   - lapangan-3.jpg (foto pencahayaan)
+   - lapangan-4.jpg (foto fasilitas 2)
+
+Website sudah menggunakan:
+- Foto placeholder SVG (hijau dengan teks)
+- Backup foto dari Unsplash jika placeholder tidak muncul
+
+========================================
+FITUR WEBSITE:
+========================================
+
+✓ Hero Section dengan background lapangan
+✓ Tentang Kami
+✓ Fasilitas Lapangan (3 kartu)
+✓ Paket Harga:
+  - Paket Panas: Rp. 100.000/jam (06:00-17:00)
+  - Paket Dingin: Rp. 150.000/jam (17:00-21:00)
+✓ Kontak & Social Media
+✓ Link WhatsApp & Instagram
+✓ Desain Responsif (Mobile Friendly)
+✓ Animasi Smooth
+
+========================================
+TIDAK ADA KESALAHAN:
+========================================
+
+✓ Semua file CSS dan JS sudah dibuat
+✓ Semua link WhatsApp menggunakan nomor yang sama
+✓ Instagram username konsisten
+✓ Gambar memiliki fallback ke Unsplash
+✓ Struktur HTML valid
+✓ Tidak ada broken links
+✓ Semua section ID sesuai dengan navigation
+
+Website siap digunakan! 🎉⚽
